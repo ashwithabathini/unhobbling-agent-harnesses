@@ -1,0 +1,676 @@
+{
+  "n_tasks": 60,
+  "n_seeds": 30,
+  "headline_hobbled_vs_unhobbled": {
+    "weak": {
+      "hobbled_success": 0.3366666666666668,
+      "unhobbled_success": 0.4294444444444444,
+      "success_delta_pp": 9.277777777777763,
+      "hobbled_tokens_per_completed": 14403.786239100784,
+      "unhobbled_tokens_per_completed": 10987.428267979443,
+      "cost_per_completed_change_pct": -23.71847175742745,
+      "tokens_per_task_change_pct": -3.029461270968359,
+      "steps_per_task_change_pct": -77.16983560236686
+    },
+    "strong": {
+      "hobbled_success": 0.34666666666666673,
+      "unhobbled_success": 0.7066666666666666,
+      "success_delta_pp": 35.99999999999998,
+      "hobbled_tokens_per_completed": 14022.697360302236,
+      "unhobbled_tokens_per_completed": 7845.696567950726,
+      "cost_per_completed_change_pct": -44.05001857801184,
+      "tokens_per_task_change_pct": 16.36464647483802,
+      "steps_per_task_change_pct": -77.16983560236686
+    }
+  },
+  "ablation_remove_one_from_hobbled": {
+    "weak": {
+      "verification_rituals": {
+        "cost_per_completed_saved_pct": -8.483267903724002,
+        "success_delta_pp": -2.722222222222226
+      },
+      "redundant_review": {
+        "cost_per_completed_saved_pct": 14.680299777428019,
+        "success_delta_pp": 4.944444444444435
+      },
+      "reasoning_scaffolds": {
+        "cost_per_completed_saved_pct": -14.592519375108015,
+        "success_delta_pp": -4.277777777777791
+      },
+      "fixed_process": {
+        "cost_per_completed_saved_pct": -6.0472441043961656,
+        "success_delta_pp": -2.000000000000013
+      },
+      "narrow_tools": {
+        "cost_per_completed_saved_pct": -10.630813832628405,
+        "success_delta_pp": -3.277777777777785
+      },
+      "mandatory_subagents": {
+        "cost_per_completed_saved_pct": 14.746916470341242,
+        "success_delta_pp": 5.166666666666664
+      },
+      "undersized_budget": {
+        "cost_per_completed_saved_pct": -161.8028986528,
+        "success_delta_pp": 27.555555555555543
+      },
+      "no_time_signal": {
+        "cost_per_completed_saved_pct": 6.642918961044808,
+        "success_delta_pp": 2.3888888888888795
+      },
+      "boosters": {
+        "cost_per_completed_saved_pct": -1.3202693577347269,
+        "success_delta_pp": -0.44444444444445286
+      }
+    },
+    "strong": {
+      "verification_rituals": {
+        "cost_per_completed_saved_pct": 7.983998063104892,
+        "success_delta_pp": 2.6666666666666616
+      },
+      "redundant_review": {
+        "cost_per_completed_saved_pct": 19.13527957547172,
+        "success_delta_pp": 7.2777777777777715
+      },
+      "reasoning_scaffolds": {
+        "cost_per_completed_saved_pct": 9.693492630871903,
+        "success_delta_pp": 3.4444444444444446
+      },
+      "fixed_process": {
+        "cost_per_completed_saved_pct": 7.880453083752581,
+        "success_delta_pp": 2.8333333333333375
+      },
+      "narrow_tools": {
+        "cost_per_completed_saved_pct": 2.613904397281608,
+        "success_delta_pp": 0.9999999999999898
+      },
+      "mandatory_subagents": {
+        "cost_per_completed_saved_pct": 13.63986875852089,
+        "success_delta_pp": 5.0555555555555465
+      },
+      "undersized_budget": {
+        "cost_per_completed_saved_pct": -209.82733504002167,
+        "success_delta_pp": 28.888888888888882
+      },
+      "no_time_signal": {
+        "cost_per_completed_saved_pct": 10.161779543687533,
+        "success_delta_pp": 3.7777777777777635
+      },
+      "boosters": {
+        "cost_per_completed_saved_pct": 4.77157406132952,
+        "success_delta_pp": 1.6111111111110965
+      }
+    }
+  },
+  "single_pattern_added_to_unhobbled": {
+    "weak": {
+      "verification_rituals": {
+        "tokens_per_task_change_pct": 23.000000000000043,
+        "cost_per_completed_change_pct": 9.806746712271508,
+        "success_delta_pp": 4.9444444444444455
+      },
+      "redundant_review": {
+        "tokens_per_task_change_pct": 89.00000000000001,
+        "cost_per_completed_change_pct": 78.48386384227427,
+        "success_delta_pp": 2.444444444444449
+      },
+      "reasoning_scaffolds": {
+        "tokens_per_task_change_pct": 15.000000000000014,
+        "cost_per_completed_change_pct": 1.035701085836882,
+        "success_delta_pp": 5.722222222222218
+      },
+      "fixed_process": {
+        "tokens_per_task_change_pct": 8.000000000000075,
+        "cost_per_completed_change_pct": 1.8769362790589827,
+        "success_delta_pp": 2.444444444444449
+      },
+      "narrow_tools": {
+        "tokens_per_task_change_pct": -2.9999999999999583,
+        "cost_per_completed_change_pct": -8.397170408991506,
+        "success_delta_pp": 2.444444444444449
+      },
+      "mandatory_subagents": {
+        "tokens_per_task_change_pct": 55.00000000000005,
+        "cost_per_completed_change_pct": 54.380952388918736,
+        "success_delta_pp": 0.2222222222222292
+      },
+      "undersized_budget": {
+        "tokens_per_task_change_pct": -20.346376227359997,
+        "cost_per_completed_change_pct": -8.02970409659528,
+        "success_delta_pp": -5.888888888888882
+      },
+      "no_time_signal": {
+        "tokens_per_task_change_pct": 3.000000000000025,
+        "cost_per_completed_change_pct": 9.432927799472935,
+        "success_delta_pp": -2.444444444444438
+      },
+      "boosters": {
+        "tokens_per_task_change_pct": 11.000000000000076,
+        "cost_per_completed_change_pct": 7.441810595830001,
+        "success_delta_pp": 1.2777777777777832
+      }
+    },
+    "strong": {
+      "verification_rituals": {
+        "tokens_per_task_change_pct": 22.999999999999954,
+        "cost_per_completed_change_pct": 22.999999999999954,
+        "success_delta_pp": 0.0
+      },
+      "redundant_review": {
+        "tokens_per_task_change_pct": 88.99999999999989,
+        "cost_per_completed_change_pct": 88.99999999999997,
+        "success_delta_pp": 0.0
+      },
+      "reasoning_scaffolds": {
+        "tokens_per_task_change_pct": 14.999999999999925,
+        "cost_per_completed_change_pct": 17.921635292571956,
+        "success_delta_pp": -1.7222222222222139
+      },
+      "fixed_process": {
+        "tokens_per_task_change_pct": 7.9999999999999405,
+        "cost_per_completed_change_pct": 10.881934458570509,
+        "success_delta_pp": -1.777777777777767
+      },
+      "narrow_tools": {
+        "tokens_per_task_change_pct": -2.9999999999999694,
+        "cost_per_completed_change_pct": -0.8020343856319334,
+        "success_delta_pp": -1.444444444444426
+      },
+      "mandatory_subagents": {
+        "tokens_per_task_change_pct": 54.999999999999986,
+        "cost_per_completed_change_pct": 55.00000000000003,
+        "success_delta_pp": 0.0
+      },
+      "undersized_budget": {
+        "tokens_per_task_change_pct": -28.542749012573697,
+        "cost_per_completed_change_pct": -21.913714249155568,
+        "success_delta_pp": -5.833333333333313
+      },
+      "no_time_signal": {
+        "tokens_per_task_change_pct": 3.000000000000025,
+        "cost_per_completed_change_pct": 7.381623598453668,
+        "success_delta_pp": -2.833333333333321
+      },
+      "boosters": {
+        "tokens_per_task_change_pct": 11.000000000000032,
+        "cost_per_completed_change_pct": 11.000000000000032,
+        "success_delta_pp": 0.0
+      }
+    }
+  },
+  "prompt_cut_analog": {
+    "weak": {
+      "cost_per_completed_change_pct": 31.43562640881632,
+      "success_delta_pp": -8.222222222222236
+    },
+    "strong": {
+      "cost_per_completed_change_pct": -22.90648520000309,
+      "success_delta_pp": 9.499999999999986
+    }
+  },
+  "all_configs": {
+    "weak": {
+      "unhobbled": {
+        "success_rate": 0.4294444444444444,
+        "success_rate_ci95": 0.026841071126002876,
+        "tokens_per_task": 4581.857954946745,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 10987.428267979443,
+        "tokens_per_completed_ci95": 689.42443773528,
+        "steps_per_task": 9.716666666666663,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "fully_hobbled": {
+        "success_rate": 0.3366666666666668,
+        "success_rate_ci95": 0.019587480037048872,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 14403.786239100784,
+        "tokens_per_completed_ci95": 871.6651843387084,
+        "steps_per_task": 42.56065132703999,
+        "steps_per_task_ci95": 2.5861116826819e-15
+      },
+      "prompt_trimmed": {
+        "success_rate": 0.2544444444444444,
+        "success_rate_ci95": 0.017365809050189564,
+        "tokens_per_task": 4641.384660964507,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 18931.706669949002,
+        "tokens_per_completed_ci95": 1379.4089096639486,
+        "steps_per_task": 28.432908,
+        "steps_per_task_ci95": 0.0
+      },
+      "prompt_only": {
+        "success_rate": 0.5655555555555555,
+        "success_rate_ci95": 0.026898132099273553,
+        "tokens_per_task": 7769.468447033879,
+        "tokens_per_task_ci95": 9.930668861498497e-13,
+        "tokens_per_completed": 13967.732903263892,
+        "tokens_per_completed_ci95": 645.4853138832814,
+        "steps_per_task": 14.544684000000009,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "scaffolds_only": {
+        "success_rate": 0.5794444444444444,
+        "success_rate_ci95": 0.02787229925904078,
+        "tokens_per_task": 6789.535489750328,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 11918.558252595272,
+        "tokens_per_completed_ci95": 558.733741090092,
+        "steps_per_task": 15.331470000000005,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      },
+      "remove_verification_rituals": {
+        "success_rate": 0.3094444444444445,
+        "success_rate_ci95": 0.01713472073734208,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 15625.698014043435,
+        "tokens_per_completed_ci95": 871.5758650157475,
+        "steps_per_task": 35.467209439200005,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_verification_rituals": {
+        "success_rate": 0.47888888888888886,
+        "success_rate_ci95": 0.027305451311954367,
+        "tokens_per_task": 5635.685284584499,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12064.937528412707,
+        "tokens_per_completed_ci95": 698.8710447710026,
+        "steps_per_task": 11.660000000000004,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      },
+      "remove_redundant_review": {
+        "success_rate": 0.3861111111111111,
+        "success_rate_ci95": 0.023445795388797704,
+        "tokens_per_task": 4599.720268393085,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 12289.267239900864,
+        "tokens_per_completed_ci95": 847.0701067040534,
+        "steps_per_task": 23.644806292800006,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "only_redundant_review": {
+        "success_rate": 0.4538888888888889,
+        "success_rate_ci95": 0.027068593316728617,
+        "tokens_per_task": 8659.711534849348,
+        "tokens_per_task_ci95": 6.620445907665664e-13,
+        "tokens_per_completed": 19610.786509587986,
+        "tokens_per_completed_ci95": 1204.9982610403945,
+        "steps_per_task": 17.490000000000002,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_reasoning_scaffolds": {
+        "success_rate": 0.29388888888888887,
+        "success_rate_ci95": 0.017474944174554287,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 16505.661536790707,
+        "tokens_per_completed_ci95": 976.1610240755919,
+        "steps_per_task": 38.6915012064,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_reasoning_scaffolds": {
+        "success_rate": 0.4866666666666666,
+        "success_rate_ci95": 0.027859827938653745,
+        "tokens_per_task": 5269.136648188757,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 11101.225181856455,
+        "tokens_per_completed_ci95": 644.1936605621308,
+        "steps_per_task": 10.688333333333336,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_fixed_process": {
+        "success_rate": 0.31666666666666665,
+        "success_rate_ci95": 0.01758107655616013,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 15274.818353254634,
+        "tokens_per_completed_ci95": 864.5679310335667,
+        "steps_per_task": 40.53395364480001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_fixed_process": {
+        "success_rate": 0.4538888888888889,
+        "success_rate_ci95": 0.026703627323230176,
+        "tokens_per_task": 4948.406591342488,
+        "tokens_per_task_ci95": 6.620445907665664e-13,
+        "tokens_per_completed": 11193.655295276732,
+        "tokens_per_completed_ci95": 667.2763451724197,
+        "steps_per_task": 10.202500000000002,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_narrow_tools": {
+        "success_rate": 0.30388888888888893,
+        "success_rate_ci95": 0.017277294716732155,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 15935.025939029338,
+        "tokens_per_completed_ci95": 926.949983309634,
+        "steps_per_task": 37.3856557536,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_narrow_tools": {
+        "success_rate": 0.4538888888888889,
+        "success_rate_ci95": 0.027068593316728617,
+        "tokens_per_task": 4444.402216298345,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 10064.795192751506,
+        "tokens_per_completed_ci95": 618.4382609572395,
+        "steps_per_task": 11.061666666666666,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_mandatory_subagents": {
+        "success_rate": 0.3883333333333334,
+        "success_rate_ci95": 0.020188793472236607,
+        "tokens_per_task": 4670.815186194321,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 12279.671913854085,
+        "tokens_per_completed_ci95": 655.9505485204224,
+        "steps_per_task": 30.40046523360001,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "only_mandatory_subagents": {
+        "success_rate": 0.4316666666666667,
+        "success_rate_ci95": 0.0270081081435131,
+        "tokens_per_task": 7101.879830167457,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 16962.496403155943,
+        "tokens_per_completed_ci95": 1108.7203560117762,
+        "steps_per_task": 13.603333333333333,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "remove_undersized_budget": {
+        "success_rate": 0.6122222222222222,
+        "success_rate_ci95": 0.02792725330612287,
+        "tokens_per_task": 22740.173223551723,
+        "tokens_per_task_ci95": 1.3240891815331329e-12,
+        "tokens_per_completed": 37709.52988971898,
+        "tokens_per_completed_ci95": 1657.4013502060434,
+        "steps_per_task": 42.56065132703999,
+        "steps_per_task_ci95": 2.5861116826819e-15
+      },
+      "only_undersized_budget": {
+        "success_rate": 0.3705555555555556,
+        "success_rate_ci95": 0.021965645609868217,
+        "tokens_per_task": 3649.6158972300573,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 10105.17029023503,
+        "tokens_per_completed_ci95": 583.8299888138879,
+        "steps_per_task": 9.716666666666663,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "remove_no_time_signal": {
+        "success_rate": 0.3605555555555556,
+        "success_rate_ci95": 0.020983225881929843,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 13446.954391915195,
+        "tokens_per_completed_ci95": 807.7242853518782,
+        "steps_per_task": 41.72612875200001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_no_time_signal": {
+        "success_rate": 0.405,
+        "success_rate_ci95": 0.02626208704266526,
+        "tokens_per_task": 4719.313693595149,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12023.864443516823,
+        "tokens_per_completed_ci95": 780.1786083591629,
+        "steps_per_task": 9.911,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_boosters": {
+        "success_rate": 0.33222222222222225,
+        "success_rate_ci95": 0.01936918154438764,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 14593.955015169242,
+        "tokens_per_completed_ci95": 873.4925389811727,
+        "steps_per_task": 39.40801048800001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_boosters": {
+        "success_rate": 0.44222222222222224,
+        "success_rate_ci95": 0.02600787253509247,
+        "tokens_per_task": 5085.86232999089,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 11805.091869035157,
+        "tokens_per_completed_ci95": 699.0103674745578,
+        "steps_per_task": 10.494000000000005,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      }
+    },
+    "strong": {
+      "unhobbled": {
+        "success_rate": 0.7066666666666666,
+        "success_rate_ci95": 0.022944312617323742,
+        "tokens_per_task": 5498.229545936097,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 7845.696567950726,
+        "tokens_per_completed_ci95": 268.0254112159801,
+        "steps_per_task": 9.716666666666663,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "fully_hobbled": {
+        "success_rate": 0.34666666666666673,
+        "success_rate_ci95": 0.021383714455949623,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 14022.697360302236,
+        "tokens_per_completed_ci95": 865.5254180571601,
+        "steps_per_task": 42.56065132703999,
+        "steps_per_task_ci95": 2.5861116826819e-15
+      },
+      "prompt_trimmed": {
+        "success_rate": 0.4416666666666666,
+        "success_rate_ci95": 0.021057138104075293,
+        "tokens_per_task": 4688.455565304578,
+        "tokens_per_task_ci95": 6.620445907665664e-13,
+        "tokens_per_completed": 10810.59026482338,
+        "tokens_per_completed_ci95": 552.2320610550848,
+        "steps_per_task": 28.432908,
+        "steps_per_task_ci95": 0.0
+      },
+      "prompt_only": {
+        "success_rate": 0.6711111111111112,
+        "success_rate_ci95": 0.023955555555555553,
+        "tokens_per_task": 9323.36213644066,
+        "tokens_per_task_ci95": 6.620445907665664e-13,
+        "tokens_per_completed": 14028.579204457892,
+        "tokens_per_completed_ci95": 508.1900302911075,
+        "steps_per_task": 14.544684000000009,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "scaffolds_only": {
+        "success_rate": 0.6572222222222223,
+        "success_rate_ci95": 0.02684107112600287,
+        "tokens_per_task": 8147.442587700391,
+        "tokens_per_task_ci95": 9.930668861498497e-13,
+        "tokens_per_completed": 12555.54113712995,
+        "tokens_per_completed_ci95": 518.978980628132,
+        "steps_per_task": 15.331470000000005,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      },
+      "remove_verification_rituals": {
+        "success_rate": 0.37333333333333335,
+        "success_rate_ci95": 0.019284562609628977,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12903.125474660645,
+        "tokens_per_completed_ci95": 642.4220304981068,
+        "steps_per_task": 35.467209439200005,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_verification_rituals": {
+        "success_rate": 0.7066666666666666,
+        "success_rate_ci95": 0.022944312617323742,
+        "tokens_per_task": 6762.822341501396,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 9650.20677857939,
+        "tokens_per_completed_ci95": 329.67125579565555,
+        "steps_per_task": 11.660000000000004,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      },
+      "remove_redundant_review": {
+        "success_rate": 0.41944444444444445,
+        "success_rate_ci95": 0.020783530254566626,
+        "tokens_per_task": 4664.088726368254,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 11339.41501638611,
+        "tokens_per_completed_ci95": 597.1568019235659,
+        "steps_per_task": 23.644806292800006,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "only_redundant_review": {
+        "success_rate": 0.7066666666666666,
+        "success_rate_ci95": 0.022944312617323742,
+        "tokens_per_task": 10391.653841819216,
+        "tokens_per_task_ci95": 1.3240891815331329e-12,
+        "tokens_per_completed": 14828.366513426869,
+        "tokens_per_completed_ci95": 506.56802719820257,
+        "steps_per_task": 17.490000000000002,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_reasoning_scaffolds": {
+        "success_rate": 0.3811111111111112,
+        "success_rate_ci95": 0.020821855433334348,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12663.40822503187,
+        "tokens_per_completed_ci95": 655.5452034304499,
+        "steps_per_task": 38.6915012064,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_reasoning_scaffolds": {
+        "success_rate": 0.6894444444444444,
+        "success_rate_ci95": 0.023203898983888267,
+        "tokens_per_task": 6322.963977826507,
+        "tokens_per_task_ci95": 9.930668861498497e-13,
+        "tokens_per_completed": 9251.77369302069,
+        "tokens_per_completed_ci95": 319.68272150765137,
+        "steps_per_task": 10.688333333333336,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_fixed_process": {
+        "success_rate": 0.3750000000000001,
+        "success_rate_ci95": 0.02146101041590353,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12917.645273747006,
+        "tokens_per_completed_ci95": 750.0261871790532,
+        "steps_per_task": 40.53395364480001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_fixed_process": {
+        "success_rate": 0.6888888888888889,
+        "success_rate_ci95": 0.023615206766706757,
+        "tokens_per_task": 5938.087909610981,
+        "tokens_per_task_ci95": 9.930668861498497e-13,
+        "tokens_per_completed": 8699.46012629344,
+        "tokens_per_completed_ci95": 310.29496655851864,
+        "steps_per_task": 10.202500000000002,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_narrow_tools": {
+        "success_rate": 0.35666666666666663,
+        "success_rate_ci95": 0.02218327468176512,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 13656.157457383804,
+        "tokens_per_completed_ci95": 906.1002868156255,
+        "steps_per_task": 37.3856557536,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_narrow_tools": {
+        "success_rate": 0.6922222222222223,
+        "success_rate_ci95": 0.025046893100351134,
+        "tokens_per_task": 5333.282659558015,
+        "tokens_per_task_ci95": 9.930668861498497e-13,
+        "tokens_per_completed": 7782.771383683416,
+        "tokens_per_completed_ci95": 288.35455851625085,
+        "steps_per_task": 11.061666666666666,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_mandatory_subagents": {
+        "success_rate": 0.3972222222222222,
+        "success_rate_ci95": 0.021422874427680018,
+        "tokens_per_task": 4707.228223433185,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 12110.019843952437,
+        "tokens_per_completed_ci95": 648.7636538372499,
+        "steps_per_task": 30.40046523360001,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "only_mandatory_subagents": {
+        "success_rate": 0.7066666666666666,
+        "success_rate_ci95": 0.022944312617323742,
+        "tokens_per_task": 8522.255796200949,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12160.829680323626,
+        "tokens_per_completed_ci95": 415.4393873847692,
+        "steps_per_task": 13.603333333333333,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "remove_undersized_budget": {
+        "success_rate": 0.6355555555555555,
+        "success_rate_ci95": 0.02480083081320295,
+        "tokens_per_task": 27288.207868262074,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 43446.14953215188,
+        "tokens_per_completed_ci95": 1740.4247085383224,
+        "steps_per_task": 42.56065132703999,
+        "steps_per_task_ci95": 2.5861116826819e-15
+      },
+      "only_undersized_budget": {
+        "success_rate": 0.6483333333333334,
+        "success_rate_ci95": 0.02423131081906666,
+        "tokens_per_task": 3928.883686504386,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 6126.413041194198,
+        "tokens_per_completed_ci95": 237.03404656079124,
+        "steps_per_task": 9.716666666666663,
+        "steps_per_task_ci95": 1.29305584134095e-15
+      },
+      "remove_no_time_signal": {
+        "success_rate": 0.38444444444444437,
+        "success_rate_ci95": 0.021979601208986656,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 12597.741768469832,
+        "tokens_per_completed_ci95": 730.8694489850416,
+        "steps_per_task": 41.72612875200001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_no_time_signal": {
+        "success_rate": 0.6783333333333333,
+        "success_rate_ci95": 0.023344434141010673,
+        "tokens_per_task": 5663.176432314181,
+        "tokens_per_task_ci95": 3.310222953832832e-13,
+        "tokens_per_completed": 8424.836357273645,
+        "tokens_per_completed_ci95": 294.9234346057321,
+        "steps_per_task": 9.911,
+        "steps_per_task_ci95": 0.0
+      },
+      "remove_boosters": {
+        "success_rate": 0.3627777777777777,
+        "success_rate_ci95": 0.02111143415764127,
+        "tokens_per_task": 4725.0,
+        "tokens_per_task_ci95": 0.0,
+        "tokens_per_completed": 13353.593970359316,
+        "tokens_per_completed_ci95": 761.541514036222,
+        "steps_per_task": 39.40801048800001,
+        "steps_per_task_ci95": 0.0
+      },
+      "only_boosters": {
+        "success_rate": 0.7066666666666666,
+        "success_rate_ci95": 0.022944312617323742,
+        "tokens_per_task": 6103.034795989069,
+        "tokens_per_task_ci95": 6.620445907665664e-13,
+        "tokens_per_completed": 8708.723190425308,
+        "tokens_per_completed_ci95": 297.50820644973805,
+        "steps_per_task": 10.494000000000005,
+        "steps_per_task_ci95": 1.9395837620114253e-15
+      }
+    }
+  }
+}
